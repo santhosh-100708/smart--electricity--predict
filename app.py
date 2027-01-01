@@ -33,21 +33,6 @@ MODEL_PATH = os.path.join(
     BASE_DIR,
     "best_electricity_model.pkl"
 )
-
-@st.cache_resource
-def load_model():
-    if os.path.exists(MODEL_PATH):
-        with open(MODEL_PATH, "rb") as file:
-            return pickle.load(file)
-    return None
-
-model = load_model()
-
-if model is None:
-    st.error("Trained model is not available")
-else:
-    st.success("Trained model loaded successfully!")
-
 INFO_PATH = os.path.join(
     BASE_DIR,
     "model_information.pkl"
