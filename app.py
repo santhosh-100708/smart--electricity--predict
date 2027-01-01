@@ -30,7 +30,7 @@ DATA_PATH = os.path.join(
 )
 
 MODEL_PATH = os.path.join(
-    "models",
+    BASE_DIR,
     "best_electricity_model.pkl"
 )
 
@@ -50,7 +50,6 @@ else:
 
 INFO_PATH = os.path.join(
     BASE_DIR,
-    "models",
     "model_information.pkl"
 )
 
